@@ -233,7 +233,7 @@ html.static-mode,html.static-mode body{height:auto;overflow:auto}
         <li>I write low-level C++: a lock-free queue, a sharded allocator, an epoll HTTP server, a vectorized query engine and a small JIT compiler.</li>
         <li>My fixes are merged into Qualcomm's eld linker and spdlog.</li>
         <li>ICPC 2026 Asia regionalist (Amritapuri), Codeforces Expert with a max of 1604, and 1000+ problems solved.</li>
-        <li>I built a 24-week offensive security course, from web hacking down to binary exploitation and fuzzing.</li>
+        <li>I fuzz microcontroller firmware under emulation, finding where the emulated hardware does things a real chip can't.</li>
         <li>I research real-time scheduling, concurrent data structures and heaps.</li>
         <li>I take on small, clearly scoped backend, data, integration, and reliability engagements.</li>
       </ul>
@@ -289,7 +289,7 @@ const ease=x=>x<0.5?2*x*x:1-Math.pow(-2*x+2,2)/2,easeInv=y=>y<0.5?Math.sqrt(y/2)
 /* One card per floor. The last entry is the top floor, the one people see first.
    Each card opens its own page; slug is also the #hash that brings you back to it. */
 const PROJECTS=[
-{slug:"security",title:"Cybersecurity",sub:"A 24-week offensive security course I built",desc:"A course from web hacking down to binary exploitation, reverse engineering and fuzzing, with a hands-on lab every week.",tags:["web","binary exploitation","fuzzing"],url:"security.html"},
+{slug:"security",title:"Cybersecurity",sub:"Firmware fuzzing and hardware security",desc:"Fuzzing microcontroller firmware under emulation, and a 6-layer hardware security module board.",tags:["firmware fuzzing","Cortex-M","HSM"],url:"security.html"},
 {slug:"research",title:"Research",sub:"Questions that don't have answers yet",desc:"Real-time scheduling with FreeRTOS on a Raspberry Pi 4, batched updates to DomLock hierarchies, and a heap pattern that runs 5.6x slower.",tags:["real-time","concurrency","data structures"],url:"research.html"},
 {slug:"competitive-programming",title:"Competitive Programming",sub:"ICPC 2026 regionalist · Codeforces Expert",desc:"ICPC 2026 Asia regionalist at Amritapuri, Codeforces max 1604 (Expert), 1000+ problems solved.",tags:["1604 max","1000+ solved","ICPC Amritapuri"],url:"competitive-programming.html"},
 {slug:"low-level",title:"Low Level",sub:"Merged into Qualcomm's linker and spdlog",desc:"Merged fixes in Qualcomm's eld linker and spdlog. A JIT compiler, a sharded allocator, a lock-free queue, an epoll HTTP server and a vectorized query engine.",tags:["C++20","lock-free","JIT"],url:"low-level.html"},
